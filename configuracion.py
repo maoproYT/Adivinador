@@ -1,5 +1,5 @@
 import random
-class Juego():
+class Reglas():
     def __init__(self):
         self.vidas = 5
         self.numero = random.randint(1,100)
@@ -8,10 +8,6 @@ class Juego():
     def __str__(self):
         return( f"REGLAS DEL JUEGO TIENES {self.vidas} VIDAS Y DEBES ADIVINAR EL NÚMERO ALEATORIO")
 
-    def bienvenida(self):
-        print("Bienvenido a el adivinador del número")
-
-jueguito = Juego()
 
 
 
