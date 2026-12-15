@@ -20,6 +20,7 @@ class Logica():
                     print(f"el {respuesta} es muy grande")
                 if jueguito.vidas == 0:
                     print(f"Perdiste, la cantidad de vidas llegó a {jueguito.vidas}")
+                    print(f"El numero era {jueguito.numero}")
                     
             else:
                 print(f"Lo lograste, el número {respuesta} que escogiste es igual al de {jueguito.numero}")
